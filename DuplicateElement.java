@@ -12,6 +12,7 @@ public class DuplicateElement {
 		 
 		//List<Integer> list = l.stream().distinct().collect(Collectors.toList());
 		System.err.println(list);
+		System.err.println("this is the new file");
 
 	}
 
